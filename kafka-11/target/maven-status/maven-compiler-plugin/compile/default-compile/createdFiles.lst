@@ -1,0 +1,7 @@
+com/example/kafkasecurity/KafkaSecurityPropertiesFactory.class
+com/example/kafkasecurity/SecurityDemoConfig.class
+com/example/kafkasecurity/KafkaSecurityDemo$1.class
+com/example/kafkasecurity/DemoMode.class
+com/example/kafkasecurity/SecureDemoRunner.class
+com/example/kafkasecurity/KafkaSecurityDemo.class
+com/example/kafkasecurity/InsecureDemoRunner.class

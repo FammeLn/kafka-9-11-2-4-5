@@ -1,0 +1,14 @@
+com/example/kafkastreamsktable/serde/DoubleSerde.class
+com/example/kafkastreamsktable/Chapter5Config.class
+com/example/kafkastreamsktable/serde/PurchaseSerde.class
+com/example/kafkastreamsktable/StreamsTopologyFactory.class
+com/example/kafkastreamsktable/KafkaStreamsKTableDemo.class
+com/example/kafkastreamsktable/serde/JsonSerde$2.class
+com/example/kafkastreamsktable/serde/DoubleSerde$2.class
+com/example/kafkastreamsktable/DemoDataProducer.class
+com/example/kafkastreamsktable/model/EnrichedPurchase.class
+com/example/kafkastreamsktable/serde/JsonSerde$1.class
+com/example/kafkastreamsktable/serde/DoubleSerde$1.class
+com/example/kafkastreamsktable/model/Purchase.class
+com/example/kafkastreamsktable/model/DepartmentInfo.class
+com/example/kafkastreamsktable/serde/JsonSerde.class

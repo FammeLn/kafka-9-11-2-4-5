@@ -1,0 +1,8 @@
+com/example/kafkaquick/ZMartConsumerWorker.class
+com/example/kafkaquick/KafkaQuickDemo.class
+com/example/kafkaquick/ZMartConsumerWorker$Chapter2RebalanceListener.class
+com/example/kafkaquick/Purchase.class
+com/example/kafkaquick/KafkaQuickConfig.class
+com/example/kafkaquick/PurchaseJson.class
+com/example/kafkaquick/ZMartPurchaseProducer.class
+com/example/kafkaquick/DepartmentPartitioner.class

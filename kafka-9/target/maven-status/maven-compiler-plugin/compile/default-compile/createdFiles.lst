@@ -1,0 +1,4 @@
+com/example/kafkapipeline/PipelineDemo.class
+com/example/kafkapipeline/PipelineConsumerTransformer.class
+com/example/kafkapipeline/PipelineConfig.class
+com/example/kafkapipeline/DemoClickProducer.class

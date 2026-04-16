@@ -1,0 +1,11 @@
+/workspaces/kafka-9-11-2-4-5/kafka-4/src/main/java/com/example/kafkastreamsstate/Chapter4Config.java
+/workspaces/kafka-9-11-2-4-5/kafka-4/src/main/java/com/example/kafkastreamsstate/DemoDataProducer.java
+/workspaces/kafka-9-11-2-4-5/kafka-4/src/main/java/com/example/kafkastreamsstate/KafkaStreamsStateDemo.java
+/workspaces/kafka-9-11-2-4-5/kafka-4/src/main/java/com/example/kafkastreamsstate/StreamsTopologyFactory.java
+/workspaces/kafka-9-11-2-4-5/kafka-4/src/main/java/com/example/kafkastreamsstate/model/Customer.java
+/workspaces/kafka-9-11-2-4-5/kafka-4/src/main/java/com/example/kafkastreamsstate/model/EnrichedPurchase.java
+/workspaces/kafka-9-11-2-4-5/kafka-4/src/main/java/com/example/kafkastreamsstate/model/Purchase.java
+/workspaces/kafka-9-11-2-4-5/kafka-4/src/main/java/com/example/kafkastreamsstate/model/RewardAccumulator.java
+/workspaces/kafka-9-11-2-4-5/kafka-4/src/main/java/com/example/kafkastreamsstate/serde/JsonSerde.java
+/workspaces/kafka-9-11-2-4-5/kafka-4/src/main/java/com/example/kafkastreamsstate/timestamp/PurchaseTimestampExtractor.java
+/workspaces/kafka-9-11-2-4-5/kafka-4/src/main/java/com/example/kafkastreamsstate/transform/RewardValueTransformer.java

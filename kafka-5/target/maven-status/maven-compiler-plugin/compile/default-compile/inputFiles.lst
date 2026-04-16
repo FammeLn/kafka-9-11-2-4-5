@@ -1,0 +1,10 @@
+/workspaces/kafka-9-11-2-4-5/kafka-5/src/main/java/com/example/kafkastreamsktable/Chapter5Config.java
+/workspaces/kafka-9-11-2-4-5/kafka-5/src/main/java/com/example/kafkastreamsktable/DemoDataProducer.java
+/workspaces/kafka-9-11-2-4-5/kafka-5/src/main/java/com/example/kafkastreamsktable/KafkaStreamsKTableDemo.java
+/workspaces/kafka-9-11-2-4-5/kafka-5/src/main/java/com/example/kafkastreamsktable/StreamsTopologyFactory.java
+/workspaces/kafka-9-11-2-4-5/kafka-5/src/main/java/com/example/kafkastreamsktable/model/DepartmentInfo.java
+/workspaces/kafka-9-11-2-4-5/kafka-5/src/main/java/com/example/kafkastreamsktable/model/EnrichedPurchase.java
+/workspaces/kafka-9-11-2-4-5/kafka-5/src/main/java/com/example/kafkastreamsktable/model/Purchase.java
+/workspaces/kafka-9-11-2-4-5/kafka-5/src/main/java/com/example/kafkastreamsktable/serde/DoubleSerde.java
+/workspaces/kafka-9-11-2-4-5/kafka-5/src/main/java/com/example/kafkastreamsktable/serde/JsonSerde.java
+/workspaces/kafka-9-11-2-4-5/kafka-5/src/main/java/com/example/kafkastreamsktable/serde/PurchaseSerde.java
